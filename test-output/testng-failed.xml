@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [OnlineVegStoreAPI-Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="PaymentServiceTests(failed)">
+    <classes>
+      <class name="com.tekstac.tests.PaymentApiTests">
+        <methods>
+          <include name="testDeletePayment"/>
+          <include name="setup"/>
+          <include name="testUpdatePaymentAmount"/>
+        </methods>
+      </class> <!-- com.tekstac.tests.PaymentApiTests -->
+    </classes>
+  </test> <!-- PaymentServiceTests(failed) -->
+</suite> <!-- Failed suite [OnlineVegStoreAPI-Suite] -->
